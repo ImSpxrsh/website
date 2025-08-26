@@ -1,3 +1,7 @@
+/* Red bar for Machine Learning */
+.ml-red {
+  background-color: #dc3545 !important;
+}
 :root,
 [data-bs-theme=light] {
   --heading-font: "Roboto", Verdana, serif;
