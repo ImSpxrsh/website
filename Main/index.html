@@ -5,15 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sparsh Roy - Finance, Data Science & Full Stack Development</title>
 
-    <!-- Third Party Plugins -->
     <link rel="stylesheet" type="text/css" href="css/vendor.css">
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Roboto:wght@400;700;900&family=Six+Caps&display=swap" rel="stylesheet">
-    <!-- custom style -->
     <link rel="stylesheet" href="style.css">
 
   </head>
@@ -23,12 +18,10 @@
       <div class="nav__content">
         <ul class="nav__list">
           <li class="nav__list-item active-nav"><a href="index.html" class="hover-target">Home</a></li>
-          <li class="nav__list-item"><a href="styles.html" class="hover-target">Styles</a></li>
-          <li class="nav__list-item"><a href="blog.html" class="hover-target">Blog</a></li>
-          <li class="nav__list-item"><a href="single-post.html" class="hover-target">Single Post</a></li>
-          <li class="nav__list-item"><a href="portfolio-masonry.html" class="hover-target">Portfolio</a></li>
-          <li class="nav__list-item"><a href="single-portfolio.html" class="hover-target">Single Portfolio</a></li>
-          <li class="nav__list-item"><a href="contact.html" class="hover-target">Contact me</a></li>
+          <li class="nav__list-item"><a href="https://github.com/ImSpxrsh/Aidsense" class="hover-target">My Github</a></li>
+          <li class="nav__list-item"><a href="https://investiq.beehiiv.com/" class="hover-target">Blog</a></li>
+          <li class="nav__list-item"><a href="https://pdfhost.io/v/2KdfTNdfyR_sparsh_roy_resume__1_" class="hover-target">Resume</a></li>
+          <li class="nav__list-item"><a href="mailto:sparsh@yipinstitute.org" class="hover-target">Contact me</a></li>
         </ul>
       </div>
     </div>
@@ -38,7 +31,154 @@
 			<label class="menu-btn" for="menu-toggle">
 			<span></span>
 			</label>
-		</nav>
+      <button id="settings-toggle" class="settings-toggle" title="Settings"><i class="fas fa-cog"></i></button>
+      <div id="settings-menu" class="settings-menu">
+        <div class="animated-bg"></div>
+        <img class="avatar" src="https://cdn.pfps.gg/pfps/46237-squidward.gif" alt="Sparsh Roy avatar" />
+        <div class="personal-greeting">Hey! Personalize your experience below 👋</div>
+        <h5>Personal Settings</h5>
+        <div class="settings-section">
+          <label>Theme Color:</label>
+          <div class="theme-switcher">
+            <button class="theme-btn red selected" title="Red" onclick="setTheme('red')" style="background:linear-gradient(135deg,#FF534A 60%,#d33a32 100%)"></button>
+            <button class="theme-btn green" title="Green" onclick="setTheme('green')" style="background:linear-gradient(135deg,#27ae60 60%,#219150 100%)"></button>
+            <button class="theme-btn yellow" title="Yellow" onclick="setTheme('yellow')" style="background:linear-gradient(135deg,#f7b731 60%,#e1a100 100%)"></button>
+            <button class="theme-btn purple" title="Purple" onclick="setTheme('purple')" style="background:linear-gradient(135deg,#8e44ad 60%,#6c3483 100%)"></button>
+          </div>
+        </div>
+        <div class="settings-section">
+          <label>Quick Links:</label>
+          <div style="display:flex;gap:10px;margin-top:6px;">
+            <a href="mailto:sparsh@yipinstitute.org" class="btn btn-outline-light btn-sm" style="border-radius:18px;font-weight:600;">Email Me</a>
+            <a href="https://www.linkedin.com/in/roysparsh/" class="btn btn-outline-primary btn-sm" style="border-radius:18px;font-weight:600;">LinkedIn</a>
+          </div>
+        </div>
+        <div class="settings-section" style="font-size:0.95rem;color:#eee;opacity:0.7;">
+          <span>“Stay curious, keep building.”</span>
+        </div>
+      </div>
+    </nav>
+    <style>
+      .settings-toggle {
+        position: fixed;
+        top: 18px;
+        left: 18px;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 2.1rem;
+        z-index: 20010;
+        cursor: pointer;
+        box-shadow: none;
+        transition: color 0.2s, background 0.2s;
+        animation: settings-pulse 2.5s infinite;
+      }
+      .settings-toggle:hover {
+        color: var(--bs-primary);
+        background: rgba(30,30,30,0.95);
+      }
+      @keyframes settings-pulse {
+        0% { filter: drop-shadow(0 0 0 var(--bs-primary, #FF534A)); }
+        70% { filter: drop-shadow(0 0 8px var(--bs-primary, #FF534A)); }
+        100% { filter: drop-shadow(0 0 0 var(--bs-primary, #FF534A)); }
+      }
+      .settings-menu {
+        display: none;
+        position: fixed;
+        top: 60px;
+        left: 18px;
+        background: rgba(30,30,30,0.65);
+        border-radius: 22px;
+        box-shadow: 0 8px 32px 0 rgba(31,38,135,0.22);
+        padding: 28px 32px 22px 32px;
+        min-width: 260px;
+        z-index: 20009;
+        color: #fff;
+        border-left: none;
+        border-top: 4px solid var(--bs-primary, #FF534A);
+        backdrop-filter: blur(18px) saturate(180%);
+        -webkit-backdrop-filter: blur(18px) saturate(180%);
+        opacity: 0;
+        transform: translateY(-20px);
+        transition: opacity 0.35s cubic-bezier(.4,2,.6,1), transform 0.35s cubic-bezier(.4,2,.6,1);
+        overflow: hidden;
+      }
+      .settings-menu .avatar {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2.5px solid var(--bs-primary, #FF534A);
+        margin-bottom: 10px;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+        z-index: 1;
+        position: relative;
+      }
+      .settings-menu .personal-greeting {
+        font-size: 1.08rem;
+        font-weight: 600;
+        margin-bottom: 18px;
+        color: var(--bs-primary, #FF534A);
+        letter-spacing: 0.5px;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.10);
+        z-index: 1;
+        position: relative;
+      }
+      .settings-menu .animated-bg {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        pointer-events: none;
+        z-index: 0;
+        background: repeating-linear-gradient(135deg,rgba(255,255,255,0.03) 0 2px,transparent 2px 20px);
+        animation: bg-move 8s linear infinite;
+      }
+      @keyframes bg-move {
+        0% { background-position: 0 0; }
+        100% { background-position: 80px 80px; }
+      }
+      .settings-menu.show {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .settings-menu h5 {
+        font-size: 1.15rem;
+        margin-bottom: 14px;
+        letter-spacing: 1.5px;
+        font-weight: 700;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      }
+      .settings-section { margin-bottom: 16px; }
+      .settings-menu .theme-switcher {
+        gap: 12px;
+        margin-top: 8px;
+        display: flex;
+      }
+      .settings-menu .theme-btn {
+        border: 2px solid #fff;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        transition: border 0.2s, box-shadow 0.2s, transform 0.2s;
+        outline: none;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+        position: relative;
+      }
+      .settings-menu .theme-btn.selected {
+        box-shadow: 0 0 0 3px var(--bs-primary);
+        border: 2.5px solid var(--bs-primary);
+        transform: scale(1.12);
+      }
+      .settings-menu .theme-btn:hover {
+        border: 2.5px solid var(--bs-primary);
+        box-shadow: 0 0 0 4px var(--bs-primary, #FF534A), 0 2px 8px rgba(0,0,0,0.18);
+        transform: scale(1.08);
+      }
+      @media (max-width: 600px) {
+        .settings-menu { left: 0; right: 0; min-width: unset; border-radius: 0 0 18px 18px; }
+        .settings-toggle { left: 8px; top: 8px; }
+      }
+    </style>
 
     <div class="container-fluid p-0">
       <div class="row g-0">
@@ -46,7 +186,7 @@
         <div class="col-lg-3 position-fixed z-1 h-100" data-aos="slide-right" data-aos-delay="200">
           <div class="sidebar p-4 p-lg-5 vh-100 d-flex flex-column position-relative">
             <a href="index.html" class="logo mb-0 text-decoration-none">Sparsh.</a>
-            <p class="bio mt-4 d-none d-lg-block" style="max-width: 200px;">
+            <p class="bio mt-4 d-none d-lg-block">
               Hi, I'm Sparsh Roy, a high school sophomore and aspiring investment banker. I'm passionate about finance and data science, and currently work as an Innovation Projects & Technology Intern at the Institute of Youth in Policy. I'm also a full stack developer. Building <a href="https://imspxrsh.github.io/Aidsense/" target="_blank" rel="noopener">Aidsense</a> to make a difference.
             </p>
             
@@ -57,7 +197,7 @@
             </div>
             
             <div class="personal-inqfo d-none d-lg-flex">
-              <p class="job-title mb-2">High School Sophomore / Full Stack Developer</p>
+              <p class="job-title mb-2">High School Sophomore / Full Stack Developer</p> 
               <p class="location">Hopewell Valley Central High School, United States</p>
             </div>
           </div>
@@ -66,17 +206,15 @@
         <div class="col-lg-9 offset-lg-3">
           <div class="row">
             
-            <!-- Main Content / data-aos="fade-up" --> 
             <div id="intro" class="col-lg-8 position-relative d-flex flex-column align-items-center"> 
               <div class="pt-4 pt-lg-5 px-4 px-lg-5 w-100 mt-5">
                 
-                <!--  slide-clip slide-in -->
                 <div class="swiper banner-slider slide-in mt-5 mt-lg-0 ">
                   <div class="swiper-wrapper">
                     <div class="swiper-slide">
                       <div class="banner-content d-flex flex-column">
                         <span class="introduction mb-3 d-block">INTRODUCTION</span>
-                        <h2 class="name mb-4 txt-fx slide-up">SPARSH ROY</h2>
+                        <h2 class="name mb-4 txt-fx slide-up">SPARSH ROY</h2> <!-- nah fr-->
                         <p class="description mb-4">
                           High school sophomore passionate about finance, data science, and building impactful technology. Founder of InvestIQ Blog and developer of Aidsense.
                         </p>
@@ -191,9 +329,9 @@
             </div>
             
             <!-- CTA Button (Desktop) -->
-            <div class="col-lg-3 d-none d-lg-block position-fixed bottom-0 end-0 p-0" style="z-index: 8;">
+            <div class="col-lg-3 d-none d-lg-block position-fixed bottom-0 end-0 p-0 contact-btn-container">
               <!-- <a href="#" class="cta-button d-block">VIEW ALL WORKS</a> -->
-        <a href="mailto:sparsh@yipinstitute.org" class="btn btn-danger w-100 btn-lg" style="font-weight:700;letter-spacing:1px;" data-aos="fade-up" data-aos-delay="800" data-aos-anchor-placement="top-bottom">
+  <a href="mailto:sparsh@yipinstitute.org" class="btn btn-danger w-100 btn-lg contact-btn" data-aos="fade-up" data-aos-delay="800" data-aos-anchor-placement="top-bottom">
           CONTACT ME
         </a>
             </div>
@@ -478,6 +616,50 @@
     </div>
 
     <!-- Bootstrap JS -->
+    <script>
+      // Theme switcher
+      function setTheme(theme) {
+        const root = document.documentElement;
+        document.querySelectorAll('.theme-btn').forEach(btn => btn.classList.remove('selected'));
+        document.querySelectorAll('.theme-btn.'+theme).forEach(btn => btn.classList.add('selected'));
+        let color, colorDark;
+        if (theme === 'red') {
+          color = '#FF534A'; colorDark = '#d33a32';
+        } else if (theme === 'green') {
+          color = '#27ae60'; colorDark = '#219150';
+        } else if (theme === 'yellow') {
+          color = '#f7b731'; colorDark = '#e1a100';
+        } else if (theme === 'purple') {
+          color = '#8e44ad'; colorDark = '#6c3483';
+        }
+        root.style.setProperty('--bs-primary', color);
+        root.style.setProperty('--bs-primary-dark', colorDark);
+        // Update all .btn-danger and .text-danger
+        document.querySelectorAll('.btn-danger').forEach(btn => {
+          btn.style.backgroundColor = color;
+          btn.style.borderColor = colorDark;
+        });
+        document.querySelectorAll('.text-danger, .theme-accent').forEach(el => {
+          el.style.color = color;
+        });
+      }
+      // Settings menu toggle with animation
+      const settingsToggle = document.getElementById('settings-toggle');
+      const settingsMenu = document.getElementById('settings-menu');
+      settingsToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (settingsMenu.classList.contains('show')) {
+          settingsMenu.classList.remove('show');
+        } else {
+          settingsMenu.classList.add('show');
+        }
+      });
+      document.addEventListener('click', function(e) {
+        if (!settingsMenu.contains(e.target) && e.target !== settingsToggle) {
+          settingsMenu.classList.remove('show');
+        }
+      });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/jquery-1.11.0.min.js"></script>
     <script src="js/plugins.js"></script>

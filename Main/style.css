@@ -1,4 +1,16 @@
-/* Red bar for Machine Learning */
+/* Custom styles for Sparsh Roy's portfolio */
+.bio {
+  max-width: 200px;
+}
+.contact-btn-container {
+  z-index: 8;
+}
+.contact-btn {
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+}
 .ml-red {
   background-color: #dc3545 !important;
 }
@@ -13,7 +25,7 @@
 
   --custom-easing: cubic-bezier(.17, .67, .83, .67);
 
-  /* theme colors */
+
   --bs-body-font-family: "Roboto", Verdana, sans-serif;
   --bs-body-font-size: 0.9rem;
   --bs-body-font-weight: 400;
@@ -46,7 +58,7 @@
 }
 
 
-/* btn */
+
 .btn {
   --bs-btn-border-radius: 0;
 }
@@ -92,12 +104,12 @@
   --bs-pagination-border-radius: 0;
 }
 
-/* breadcrumb */
+
 .breadcrumb {
   --bs-breadcrumb-item-padding-x: 1em;
 }
 
-/* text white */
+
 .text-white {
   --heading-color: var(--bs-light);
   --bs-breadcrumb-item-active-color: var(--bs-light);
@@ -113,7 +125,7 @@
   --bs-navbar-active-color: var(--bs-light);
 }
 
-/* accordion */
+
 .accordion {
   --bs-accordion-border-width: 0;
   --bs-accordion-border-radius: 0;
@@ -142,13 +154,13 @@
   filter: invert(0) sepia(1) saturate(0) hue-rotate(0deg);
 }
 
-/* form control */
+
 .form-control:focus {
   border-color: #ccc;
   box-shadow: 0 0 0 0.25rem rgba(200, 200, 200, .25);
 }
 
-/* dark theme */
+
 [data-bs-theme=dark] {
   color-scheme: dark;
 
@@ -176,7 +188,6 @@
   --bs-bg-opacity: 0.1;
 }
 
-/* ++++++++++++++++++++ */
 
 :root {
   --primary-color: #d43030;
@@ -434,8 +445,6 @@ body {
 }
 
 
-/*----- 6.1 Preloader
---------------------------------------------------------------*/
 *#overlayer {
   width: 100%;
   height: 100%;
@@ -508,8 +517,6 @@ body {
 }
 
 
-/*----- Header Menu
---------------------------------------------------------------*/
 #menu-toggle {
   opacity: 0;
 }
@@ -570,7 +577,7 @@ body {
 }
 
 
-/*----- Nav Sidebar
+/* do i just end it all cuz ts pmo ngl bro 
 --------------------------------------------------------------*/
 .nav-overlay {
   position: fixed;
@@ -744,7 +751,7 @@ body.nav-active .nav-overlay:before {
   -webkit-transition-delay: 0s;
   transition-delay: 0s;
 }
-
+/* na this all for mr morgan fr she done taugh us all right*/
 body.nav-active .nav__list-item {
   opacity: 1;
   -webkit-transform: translateX(0%);
@@ -811,8 +818,7 @@ body.nav-active .nav__list-item:nth-child(10) {
 }
 
 
-/*----- Skills
---------------------------------------------------------------*/
+
 .skill-chart li {
   width: 100%;
   margin-bottom: 40px;
@@ -855,7 +861,6 @@ body.nav-active .nav__list-item:nth-child(10) {
 }
 
 
-/* slide in */
 .slide-in .swiper-slide span,
 .slide-in .swiper-slide h2,
 .slide-in .swiper-slide p,
@@ -935,7 +940,6 @@ body.nav-active .nav__list-item:nth-child(10) {
 }
 
 
-/* swipe animation */
 .swipe-up {
   clip-path: inset(0 0 100% 0);
   display: block;
@@ -945,7 +949,6 @@ body.nav-active .nav__list-item:nth-child(10) {
   animation: 1s swipe-up forwards;
 }
 
-/*.down-leave-active { animation: 1s down-leave; }*/
 @keyframes swipe-up {
   0% {
     clip-path: inset(0 0 100% 0);
@@ -956,7 +959,7 @@ body.nav-active .nav__list-item:nth-child(10) {
   }
 }
 
-/* polygon */
+/* can someone buy me cursor*/ 
 .polygon {
   clip-path: polygon(0 0, 100% 0, 100% 20%, 100% 100%, 80% 100%, 20% 100%, 0 100%, 0% 20%);
 }
@@ -994,23 +997,19 @@ body.nav-active .nav__list-item:nth-child(10) {
   }
 }
 
-/*@keyframes down-leave {
-  0% { clip-path: inset(0); }
-  100% { clip-path: inset(100% 0 0 0); }
-}*/
+
 .swipe-up {
   --delay: 0.05s;
 }
 
 .swipe-up {
   animation-delay: 1s;
-  /* animation-delay: data(swipe-delay); */
+
 }
 
-/* Text Effects */
+/* Stupid ahh effects for these letters lets goooo :COOL:  */
 .txt-fx {
   overflow: hidden;
-  /* line-height: var(--heading-line-height); */
 }
 
 .txt-fx.zoom {
